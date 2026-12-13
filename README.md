@@ -1,9 +1,8 @@
 ### Support me!
 
 👋🤠 Hey, fellow wanderer! I have done a lot of work here, so you can show your appreciation for it and motivate me for further improvements by making a donation (any amount will be appreciated)!
-↓ There are different donation options, so click the button below to learn more!
 
-<noscript><a href="https://liberapay.com/buljion"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a></noscript>  
+[![Donate using Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/buljion) [![Donate using Ko-fi](https://img.shields.io/badge/Ko--fi-Donate-FF6433?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/buljion)
 
 # PlagueSur icon theme
 
