@@ -2,7 +2,7 @@
 
 👋🤠 Hey, fellow wanderer! I have done a lot of work here, so you can show your appreciation for it and motivate me for further improvements by making a donation (any amount will be appreciated)!
 
-[![Donate using Liberapay](https://liberapay.com/assets/widgets/donate.svg)](https://liberapay.com/buljion) [![Donate using Ko-fi](https://img.shields.io/badge/Ko--fi-Donate-FF6433?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/buljion)
+**Donate:** [![Donate using Liberapay](https://img.shields.io/badge/Liberapay-F6C915?style=for-the-badge&logo=liberapay&logoColor=black)](https://liberapay.com/buljion) [![Donate using Ko-fi](https://img.shields.io/badge/Ko--fi-FF6433?style=for-the-badge&logo=ko-fi&logoColor=black)](https://ko-fi.com/buljion)
 
 # PlagueSur icon theme
 
